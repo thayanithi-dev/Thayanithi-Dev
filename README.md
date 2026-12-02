@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://thayanithi.tech"><img src="./assets/badges/badge-portfolio.svg" alt="Portfolio" height="28" /></a> <a href="https://www.linkedin.com/in/thayanithi15"><img src="./assets/badges/badge-linkedin.svg" alt="LinkedIn" height="28" /></a> <a href="https://github.com/thayanithi-dev"><img src="./assets/badges/badge-github.svg" alt="GitHub" height="28" /></a> <a href="https://leetcode.com/u/thayanithi04/"><img src="./assets/badges/badge-leetcode.svg" alt="LeetCode" height="28" /></a> <a href="https://x.com/Thayanithi887"><img src="./assets/badges/badge-x.svg" alt="X" height="28" /></a> <a href="mailto:thayanithi2006s@gmail.com"><img src="./assets/badges/badge-email.svg" alt="Email" height="28" /></a>
+<a href="https://thayanithi.tech"><img src="./assets/badges/badge-portfolio.svg" alt="Portfolio" width="17.48%" /></a> <a href="https://www.linkedin.com/in/thayanithi15"><img src="./assets/badges/badge-linkedin.svg" alt="LinkedIn" width="17.47%" /></a> <a href="https://github.com/thayanithi-dev"><img src="./assets/badges/badge-github.svg" alt="GitHub" width="16.09%" /></a> <a href="https://leetcode.com/u/thayanithi04/"><img src="./assets/badges/badge-leetcode.svg" alt="LeetCode" width="18.75%" /></a> <a href="https://x.com/Thayanithi887"><img src="./assets/badges/badge-x.svg" alt="X" width="10.47%" /></a> <a href="mailto:thayanithi2006s@gmail.com"><img src="./assets/badges/badge-email.svg" alt="Email" width="14.74%" /></a>
 
 </div>
 
