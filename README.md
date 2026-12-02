@@ -31,25 +31,37 @@
       <img src="./assets/projects-readme/reqtimeline.svg" alt="reqtimeline - Express.js Request Profiler (npm)" width="100%" /><br/><br/>
       <strong>reqtimeline - Express.js Profiler (npm)</strong> · <code>2025</code><br/>
       <sub><code>Node.js</code> · <code>Express</code> · <code>CLI</code> · <code>Heuristics</code></sub><br/>
-      Zero-dependency npm profiler with sub-ms tracking, nested timeline trees, critical-path detection, and real-time <strong>P50–P99</strong> scoring.<br/><br/><br/>
+      Zero-dependency npm profiler with sub-ms tracking, nested timeline trees, critical-path detection, and real-time <strong>P50–P99</strong> scoring.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/projects-readme/eq-rev.svg" alt="Eq Rev - Quick Commerce Growth Platform" width="100%" /><br/><br/>
+      <strong>Eq Rev - Quick Commerce Growth Platform</strong> · <code>2025</code><br/>
+      <sub><code>React.js</code> · <code>Node.js</code> · <code>BigQuery</code> · <code>Cloudflare</code></sub><br/>
+      3-module SaaS tracking <strong>1,000+ stores</strong> with <strong>Google BigQuery</strong> aggregations, Cloudflare edge acceleration, and OTP RBAC.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <img src="./assets/projects-readme/cnc-vault.svg" alt="CNC Vault - Industrial Centralized Parameter System" width="100%" /><br/><br/>
       <strong>CNC Vault - Industrial Parameter System</strong> · <code>2024</code><br/>
       <sub><code>Next.js</code> · <code>TypeScript</code> · <code>Express</code> · <code>MongoDB</code> · <code>GCS</code></sub><br/>
-      Enterprise CNC/PLC backup with version control, RBAC, conflict handling, and GCS diagnostics lifting reliability by <strong>70%</strong>.<br/><br/><br/>
+      Enterprise CNC/PLC backup with version control, RBAC, conflict handling, and GCS diagnostics lifting reliability by <strong>70%</strong>.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/projects-readme/dev-rank.svg" alt="Dev Rank - AI-Powered Developer Ranking Platform" width="100%" /><br/><br/>
+      <strong>Dev Rank - Developer Ranking Platform</strong> · <code>2024</code><br/>
+      <sub><code>Next.js</code> · <code>TypeScript</code> · <code>Express</code> · <code>MongoDB</code> · <code>LLMs</code></sub><br/>
+      Benchmarking engine collecting GitHub &amp; LeetCode telemetry via OTP-verified scrapers with LLM scoring heuristics.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <img src="./assets/projects-readme/saha-yatri.svg" alt="Saha Yatri - Tourist Safety &amp; Smart Travel App" width="100%" /><br/><br/>
       <strong>Saha Yatri - Tourist Safety Mobile App</strong> · <code>2024</code><br/>
       <sub><code>React Native</code> · <code>Leaflet Maps</code> · <code>Gradle</code> · <code>i18n</code></sub><br/>
       Cross-platform travel safety app (SIH 2025) featuring real-time Leaflet tracking, one-touch SOS telemetry dispatch, and multi-language support.
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/projects-readme/eq-rev.svg" alt="Eq Rev - Quick Commerce Growth Platform" width="100%" /><br/><br/>
-      <strong>Eq Rev - Quick Commerce Growth Platform</strong> · <code>2025</code><br/>
-      <sub><code>React.js</code> · <code>Node.js</code> · <code>BigQuery</code> · <code>Cloudflare</code></sub><br/>
-      3-module SaaS tracking <strong>1,000+ stores</strong> with <strong>Google BigQuery</strong> aggregations, Cloudflare edge acceleration, and OTP RBAC.<br/><br/><br/>
-      <img src="./assets/projects-readme/dev-rank.svg" alt="Dev Rank - AI-Powered Developer Ranking Platform" width="100%" /><br/><br/>
-      <strong>Dev Rank - Developer Ranking Platform</strong> · <code>2024</code><br/>
-      <sub><code>Next.js</code> · <code>TypeScript</code> · <code>Express</code> · <code>MongoDB</code> · <code>LLMs</code></sub><br/>
-      Benchmarking engine collecting GitHub &amp; LeetCode telemetry via OTP-verified scrapers with LLM scoring heuristics.<br/><br/><br/>
       <img src="./assets/projects-readme/telegram-reminder-bot.svg" alt="Telegram Reminder Bot - Fault-Tolerant Automation" width="100%" /><br/><br/>
       <strong>Telegram Reminder Bot</strong> · <code>2024</code><br/>
       <sub><code>Node.js</code> · <code>Telegram Bot API</code> · <code>MongoDB Atlas</code> · <code>Luxon</code></sub><br/>
