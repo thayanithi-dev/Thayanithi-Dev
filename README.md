@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/readme/banner/thayanithi-profile-black.gif" alt="Thayanithi S - Full Stack and Cloud Engineer | AI/LLM Systems | Distributed Architect" width="100%" />
+<img src="./assets/readme/banner/thayanithi-banner.gif" alt="Thayanithi S - Full Stack and Cloud Engineer | AI/LLM Systems | Distributed Architect" width="100%" />
 
 <br/>
 <br/>
